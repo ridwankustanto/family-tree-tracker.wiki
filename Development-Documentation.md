@@ -2,8 +2,7 @@
 Welcome to the family-tree-tracker wiki!
 
 # ERD
-![family-tree-tracker drawio](https://user-images.githubusercontent.com/19152005/174241981-a94273bb-994a-48af-bd59-493d8e3911c5.png)
-
+![family-tree-tracker drawio](https://user-images.githubusercontent.com/19152005/174244857-f4169f99-3b29-4e17-a471-fc0160f0f348.png)
 
 # Features
 - [ ] On boarding
